@@ -1,0 +1,3 @@
+This file is created in feature1 branch.
+It contains new feature development details.
+Created for GitHub practical assignment.
